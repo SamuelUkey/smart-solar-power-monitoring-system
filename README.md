@@ -67,3 +67,6 @@ Open with **KiCad 10.0+** (`kicad solar_monitor.kicad_pro`).
 
 ## License
 Design files provided as-is for use and modification.
+
+<img width="74" height="43" alt="image" src="https://github.com/user-attachments/assets/c2544cb9-c160-49ed-b9f7-7bcff0aa6303" />
+
