@@ -1,0 +1,46 @@
+Reference,Qty,Value,Footprint,MPN/Part,Notes
+U1,1,ESP32-WROOM-32E,RF_Module:ESP32-WROOM-32,Espressif ESP32-WROOM-32E-N4,WiFi+BT MCU module
+U2,1,INA219AIDR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Texas Instruments INA219AIDR,PV side current/voltage/power monitor (I2C 0x40)
+U3,1,INA219AIDR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Texas Instruments INA219AIDR,Battery side current/voltage monitor (I2C 0x41)
+U4,1,LM2596S-5.0,Package_TO_SOT_SMD:TO-263-5_TabPin3,TI LM2596S-5.0/NOPB,Buck regulator 7-40V in to 5V out
+U5,1,AMS1117-3.3,Package_TO_SOT_SMD:SOT-223-3_TabPin2,AMS AMS1117-3.3,3.3V LDO for ESP32 and sensors
+U6,1,CH340C,Package_SO:SOIC-16_3.9x9.9mm_P1.27mm,WCH CH340C,USB-UART bridge for programming/debug
+Q1,1,AO3400A,Package_TO_SOT_SMD:SOT-23,AOS AO3400A,N-MOSFET low-side load switch (30V/5.8A logic level)
+D1,1,SS34,Diode_SMD:D_SMA,SS34,Schottky catch diode for buck converter
+D2,1,SS34,Diode_SMD:D_SMA,SS34,Input reverse-polarity protection
+D3,1,LED Green,LED_SMD:LED_0805_2012Metric,Generic green LED,Power indicator
+D4,1,LED Blue,LED_SMD:LED_0805_2012Metric,Generic blue LED,Status / user LED (IO2)
+L1,1,33uH 5A,Inductor_SMD:L_10.4x10.4_H4.8,Sunlord MSS1048-333MLC or equiv,Buck inductor (>=5A sat)
+RSH1,1,50mOhm 1% 2W,Resistor_SMD:R_2512_6332Metric,Generic 2512 shunt,PV current shunt (max ~3A -> 150mV)
+RSH2,1,50mOhm 1% 2W,Resistor_SMD:R_2512_6332Metric,Generic 2512 shunt,Battery/load current shunt
+R1,1,100k 1%,Resistor_SMD:R_0603_1608Metric,Generic,PV voltage divider (high side)
+R2,1,10k 1%,Resistor_SMD:R_0603_1608Metric,Generic,PV voltage divider (low side) -> ~3.0V at 33V
+R3,1,100k 1%,Resistor_SMD:R_0603_1608Metric,Generic,Battery voltage divider (high side)
+R4,1,27k 1%,Resistor_SMD:R_0603_1608Metric,Generic,Battery voltage divider (low side)
+R5,1,4.7k,Resistor_SMD:R_0603_1608Metric,Generic,I2C SDA pull-up
+R6,1,4.7k,Resistor_SMD:R_0603_1608Metric,Generic,I2C SCL pull-up
+R7,1,4.7k,Resistor_SMD:R_0603_1608Metric,Generic,DS18B20 data pull-up
+R8,1,10k,Resistor_SMD:R_0603_1608Metric,Generic,ESP32 EN pull-up
+R9,1,1k,Resistor_SMD:R_0603_1608Metric,Generic,Power LED resistor
+R10,1,100R,Resistor_SMD:R_0603_1608Metric,Generic,MOSFET gate series resistor
+R11,1,10k,Resistor_SMD:R_0603_1608Metric,Generic,MOSFET gate pull-down
+R12,1,1k,Resistor_SMD:R_0603_1608Metric,Generic,Status LED resistor
+R13,1,5.1k,Resistor_SMD:R_0603_1608Metric,Generic,USB-C CC1 pull-down
+R14,1,5.1k,Resistor_SMD:R_0603_1608Metric,Generic,USB-C CC2 pull-down
+C1,1,100uF 50V,Capacitor_SMD:CP_Elec_8x10.5,Electrolytic,Buck input bulk capacitor
+C2,1,220uF 10V,Capacitor_SMD:CP_Elec_8x10.5,Electrolytic,Buck output bulk capacitor
+C3,1,100nF 50V,Capacitor_SMD:C_0805_2012Metric,MLCC,Buck input decoupling
+C4,1,10uF 10V,Capacitor_SMD:C_0805_2012Metric,MLCC,LDO input
+C5,1,22uF 10V,Capacitor_SMD:C_0805_2012Metric,MLCC,LDO output
+C6,1,100nF,Capacitor_SMD:C_0603_1608Metric,MLCC,PV ADC filter
+C7,1,100nF,Capacitor_SMD:C_0603_1608Metric,MLCC,Battery ADC filter
+C8,1,1uF,Capacitor_SMD:C_0603_1608Metric,MLCC,EN reset delay
+J1,1,Screw Terminal 1x2 5.08mm,TerminalBlock:TerminalBlock_1x02_P5.08mm,"Phoenix/Any 2-pin 5.08mm",PV panel input
+J2,1,Screw Terminal 1x2 5.08mm,TerminalBlock:TerminalBlock_1x02_P5.08mm,"Phoenix/Any 2-pin 5.08mm",Battery connection
+J3,1,Screw Terminal 1x2 5.08mm,TerminalBlock:TerminalBlock_1x02_P5.08mm,"Phoenix/Any 2-pin 5.08mm",Load output (switched)
+J4,1,USB-C Receptacle 16P,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,GCT USB4105-GF-A,USB-C for programming/power
+J5,1,PinHeader 1x4 2.54mm,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,Generic,I2C expansion (GND/3V3/SDA/SCL)
+TH1,1,PinHeader 1x3 2.54mm,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,Generic,DS18B20 temperature sensor header
+SW1,1,Push Button,Button_Switch_SMD:SW_SPST_B3U-1000P,Omron B3U-1000P,Reset
+SW2,1,Push Button,Button_Switch_SMD:SW_SPST_B3U-1000P,Omron B3U-1000P,Boot (IO0)
+H1-H4,4,M3 Mounting Hole,MountingHole:MountingHole_3.2mm_M3,-,Mechanical mounting
