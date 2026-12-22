@@ -11,7 +11,7 @@ A KiCad 10 project for a **smart solar power generation monitoring system**. The
 
 ## Screenshots / renders
 ### Schematic
-![Schematic](Schematic.svg)
+![Schematic](images/Schematic.svg)
 
 ### PCB (top)
 ![PCB top](images/pcb-top.svg)
